@@ -96,7 +96,7 @@ For each activity, determine the correct organization based on a set of conditio
 
 [TLDR Diagram](https://www.tldraw.com/f/DwoGIljlsCClaO8D1lkIX?d=v938.-1488.5203.4524.n2BktqWzr90RnvMpgw70m)
 
-![Affiliations algorithm flow](../images/affiliations.png)
+[[images/affiliations.png]]
 
 ## Technical implementation
 
