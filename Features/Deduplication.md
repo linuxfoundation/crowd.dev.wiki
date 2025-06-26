@@ -60,13 +60,11 @@ TBD
 
 TBD
 
-#### Algorithm to generate suggestions
-
-**People Merge Suggestions**
+#### Algorithm to generate people merge suggestions
 
 ![People Merge suggestions](https://raw.githubusercontent.com/wiki/CrowdDotDev/crowd.dev/images/members-merge-suggestions.png)
 
-**Organizations Merge Suggestions**
+#### Algorithm to generate organization merge suggestions
 
 ![Organization Merge suggestions](https://raw.githubusercontent.com/wiki/CrowdDotDev/crowd.dev/images/organizations-merge-suggestions.png)
 
