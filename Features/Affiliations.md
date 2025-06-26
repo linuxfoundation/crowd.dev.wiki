@@ -121,3 +121,7 @@ The [updateActivities](https://github.com/CrowdDotDev/crowd.dev/blob/feat/insigh
      * Note: Currently, relationship data exists in both `activities` and `activityRelations` tables
    * The `activityRelations` table was introduced for the Insights project
    * Future plan: Remove all relationship data from `activities` to reduce complexity.
+
+#### Data Schema
+
+![Affiliations data schema](https://raw.githubusercontent.com/wiki/CrowdDotDev/crowd.dev/images/affiliations-data-schema.png)

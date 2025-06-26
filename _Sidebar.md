@@ -1,7 +1,7 @@
 * [Home](https://github.com/CrowdDotDev/crowd.dev/wiki)
 * Features
   * [Affiliations](https://github.com/CrowdDotDev/crowd.dev/wiki/Affiliations)
-  * [Merge Suggestions](https://github.com/CrowdDotDev/crowd.dev/wiki/Merge-Suggestions)
+  * [Deduplication](https://github.com/CrowdDotDev/crowd.dev/wiki/Deduplication)
   * [Organization Enrichment](https://github.com/CrowdDotDev/crowd.dev/wiki/Organization-Enrichment)
   * [People Enrichment](https://github.com/CrowdDotDev/crowd.dev/wiki/People-Enrichment)
 * Areas
