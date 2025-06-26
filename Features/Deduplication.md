@@ -77,6 +77,8 @@ TBD
 
 #### Components
 
+![Deduplication components](https://raw.githubusercontent.com/wiki/CrowdDotDev/crowd.dev/images/deduplication-components.png)
+
 **People merges**
 
 ![People merge](https://raw.githubusercontent.com/wiki/CrowdDotDev/crowd.dev/images/member-merge.png)
