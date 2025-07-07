@@ -104,7 +104,7 @@ For each activity, determine the correct organization based on a set of conditio
 * The affiliation update process consists of two main steps:
     1. The [prepareMemberAffiliationsUpdate](https://github.com/CrowdDotDev/crowd.dev/blob/302ae2cc02c3b069a834e2a3c387bf0a2251e513/services/libs/data-access-layer/src/old/apps/profiles_worker/index.ts#L35) method prepares the data for the update.
     2. The [runMemberAffiliationsUpdate](https://github.com/CrowdDotDev/crowd.dev/blob/302ae2cc02c3b069a834e2a3c387bf0a2251e513/services/libs/data-access-layer/src/old/apps/profiles_worker/index.ts#L340) method executes the update operations.
-* Updates are triggered automatically through the [memberUpdate](https://github.com/CrowdDotDev/crowd.dev/blob/feat/insights-projects-cleanup/services/apps/profiles_worker/src/workflows/member/memberUpdate.ts#L18) workflow, which is orchestrated by Temporal.
+* Updates are triggered automatically through the [memberUpdate](https://github.com/CrowdDotDev/crowd.dev/blob/15bd4c71525475f8ca4b0e70ed3f52d2cec86da7/services/apps/profiles_worker/src/workflows/member/memberUpdate.ts#L18) workflow, which is orchestrated by Temporal.
 * The main focus of the update process is to maintain the relationships between activities, `memberId`, and `organizationId`.
 
 #### Activity Updates
